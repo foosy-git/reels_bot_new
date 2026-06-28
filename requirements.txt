@@ -1,0 +1,6 @@
+google-generativeai
+google-cloud-aiplatform
+google-cloud-texttospeech
+moviepy
+requests
+python-dotenv
